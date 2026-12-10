@@ -14,6 +14,7 @@ Standard enterprise chatbots expose raw documents to external models and can inv
 * **Offline & Cloud Flexibility:** Works out of the box using local Sentence-Transformers (`all-MiniLM-L6-v2`) or connects to an OpenAI-compatible API when `OPENAI_API_KEY` is set.
 
 ---
+<img width="1908" height="8389" alt="screencapture-itchy-glasses-play-loca-lt-docs-2026-12-10-12_39_53" src="https://github.com/user-attachments/assets/f6e02042-e725-40a4-a71e-441ab66ba4fe" />
 
 ## Architecture & Repository Layout
 
