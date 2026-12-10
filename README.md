@@ -1,4 +1,4 @@
-DPDP & PII-Safe Enterprise RAG API
+#DPDP & PII-Safe Enterprise RAG API
 
 A privacy-first Retrieval-Augmented Generation (RAG) microservice built with FastAPI, ChromaDB, and Docker. It enforces DPDP data privacy rules by redacting sensitive personal identifiers before indexing and blocks ungrounded answers using cosine-similarity thresholds.
 
